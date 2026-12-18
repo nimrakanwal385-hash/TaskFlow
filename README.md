@@ -36,7 +36,7 @@ TaskFlow is a React-based Task Management System that helps users organize, mana
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/nimrakanwal385-hash/TaskFlow.git
 ```
 
 Navigate to the project folder:
